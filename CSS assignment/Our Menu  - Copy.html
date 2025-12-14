@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Menu</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    
+    body {
+      margin: 0;
+      font-family: Arial;
+    } 
+    .grid-container{
+      display:grid ;
+      grid-template-columns: auto auto auto auto auto ;
+      row-gap: 40px;
+      column-gap: 40px;
+      padding :20px;
+
+    }
+    .grid-item{
+      border: solid;
+      text-align: center; 
+      background-color: blanchedalmond;
+       
+    }
+    .grid-container>.grid-item3:hover{
+    display: grid;
+    text-align: center;
+    background-color: gold; 
+    border: solid;
+    }
+
+    p.solid {
+      border-style: solid;
+      background-color: blanchedalmond;
+      text-align: center;
+    }
+  
+    .row {
+      display: flex;
+      flex-wrap: wrap;
+      padding: 0 4px;
+    }
+    
+    .column {
+      flex: 25%;
+      max-width: 25%;
+      padding: 0 4px;
+    }
+    
+    .column img {
+      margin-top: 8px;
+      vertical-align: middle;
+    }
+    
+    @media (max-width: 800px) {
+      .column {
+        flex: 50%;
+        max-width: 50%;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .column{
+        flex: 100%;
+        max-width: 100%;
+      }
+    }
+    </style>
+    </head>
+    <body>
+      <p class="solid black"><strong>Breakfast</strong></p>
+      <div class="row"> 
+      <img src="image/download (1).jpg" style="width:20%"> 
+      <img src="image/pan cakes.jpg" style="width:20%">
+      <img src="image/th.jpg" style="width:20%">
+      <img src="image/coffee.jpg" style="width:20%">
+      <img src="image/oats bowl.jpg" style="width:20%">
+      </div> 
+      <div class="grid-container">
+        <div class="grid-item"><strong>Sandwitch</strong></div>
+        <div class="grid-item"><strong>PanCakes</strong></div>
+        <div class="grid-item3">Herbal Tea</div>
+        <div class="grid-item"><strong>Coffee</strong></div>
+        <div class="grid-item"><strong>OatsBowl</strong></div>
+      </div>
+      <p class="solid"><strong>Lunch</strong></p> 
+      <div class="row"> 
+        <img src="image/download.jpg" style="width:20%">
+        <img src="image/pav bhaji.jpg" style="width:20%">
+        <img src="image/pizza.jpg" style="width:20%">
+        <img src="image/white sauce pasta.jpg" style="width:20%">
+        <img src="image/sushi.jpg" style="width:20%">
+        </div>
+         <div class="grid-container">
+        <div class="grid-item"><strong>Burger</strong></div>
+        <div class="grid-item"><strong>Paw Bhaji</strong></div>
+        <div class="grid-item"><strong>Pizza</strong></div>
+        <div class="grid-item"><strong>White Sauce Pasta</strong></div>
+        <div class="grid-item"><strong>Sushi</strong></div>
+      </div>
+  </div>
+</body>
+</html>

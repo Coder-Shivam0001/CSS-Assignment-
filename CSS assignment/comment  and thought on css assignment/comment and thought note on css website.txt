@@ -1,0 +1,20 @@
+Thought:-
+I have done css assignment for Resturant. I have created Four html with css pages According to the assignment intruction.In the first page (Home page) and I have created three buttons in our Home Page like Our Menu, Contact Us, About Us which are links into our different pages. You can check menu items of resturant when you clicked on Our Menu Page button and you can check Conatact Us detail of resturant when you clicked on Contact Us button and also you can check About Us deatil of resturant when you clicked on About Us button. 
+Comment:- 
+ <!-- This is a comment -->
+<!-- <header>This is a Header tag to give more than one heading to your pages </header> -->
+<!--<body>This is a body tag to 
+<!-- <nav>This is a navigation tag of this page </nav> -->
+<!-- <ul>This is Unordred list for navigation items </ul> -->
+<!-- <li><a href>This is Link tag to link your multuiple pages </a> </li> -->
+<!-- <title>This tag is used to give title of your web page </title> -->
+<!-- <i>This tag is used to give italic shape to your text </i> -->
+<!-- <br>This tag is used to give the seperation b/w your items <br> -->
+<!-- <H1>This tag is used to give the main title on a webpages </H1> -->
+<!-- <p>This tag is used to give the  more then one paragraph </p> -->
+<!-- <div>This tag  is used create divison or section </div> -->
+<!-- <img>This tag is used to embed an imageor holds space for reference image </img> -->
+<!-- <form>Thistag is used to crate check box,radio button and submit button </form> -->
+<!-- <style>This tag is used to define style information </style> -->
+<!-- <strong>This tag is used to bold the text </strong>-->
+<!--<button>This tag is used to create responsive button more than one</button>-->
